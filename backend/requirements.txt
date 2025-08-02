@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+PyMuPDF         # for PDF
+python-docx     # for .docx
+langchain
+transformers
+huggingface_hub
+python-dotenv
