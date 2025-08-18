@@ -16,11 +16,11 @@ async def generate_quiz_from_file(file: UploadFile = File(...)):
 
         # Generate quiz from truncated text
         quiz = generate_quiz(truncated_text)
-        print("📝 Truncated Text:", truncated_text[:300], "...")
+        print("Truncated Text:", truncated_text[:300], "...")
 
 
         # Log for debugging
-        print("✅ QUIZ GENERATED:", quiz)
+        print("QUIZ GENERATED:", quiz)
 
         # If quiz is empty, fallback dummy quiz (for frontend confirmation)
         if not quiz:
@@ -47,5 +47,5 @@ async def generate_quiz_from_file(file: UploadFile = File(...)):
         return {"quiz": quiz}
 
     except Exception as e:
-        print("❌ QUIZ GENERATION ERROR:", e)
+        print("QUIZ GENERATION ERROR:", e)
         return {"error": str(e), "quiz": []}
